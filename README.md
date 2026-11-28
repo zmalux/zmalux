@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wkosh/wkosh/main/assets/header-v2.svg" width="100%" alt="wkosh — reverse engineering and cybersecurity, blue and purple binary header" />
+  <img src="https://raw.githubusercontent.com/wkosh/wkosh/main/assets/header-v2.svg" width="100%" alt="zmalu — reverse engineering and cybersecurity, blue and purple binary header" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ## About
 
-I'm **wkosh**, from Brazil. I like figuring out how software works, especially Windows applications, and building things of my own.
+I'm **zmalu**, from Brazil. I like figuring out how software works, especially Windows applications, and building things of my own.
 
 **Reverse engineering and cybersecurity** are what I'm spending more time on. I also vibe-code: I use AI to prototype ideas, and I'm learning by reading, testing, and reworking what comes out of it.
 
